@@ -1,7 +1,7 @@
 [harness20]
 desc {}
-uniq 1
-sheets {sheet1}
+uniq 2
+sheets {sheet1 sheet1_1}
 [resources]
 <font>
 {-adobe-helvetica-medium-r-normal--*-40-100-100-*-*-*-*}
@@ -29,3 +29,8 @@ sheet1
 uniq Test_jingzou_prv6_B1_0_
 <external>
 Test_jingzou_prv6_B1_0_
+[sheet]
+sheet1_1
+uniq Test_jingzou_prv6_B1_1_1_
+<external>
+Test_jingzou_prv6_B1_1_1_
